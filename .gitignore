@@ -16,6 +16,7 @@ Assets/AssetStoreTools/
 .idea/
 .gradle/
 *.csproj
+!TestHarness/RaftarRush.Tests.csproj
 *.unityproj
 *.sln
 *.suo
