@@ -42,3 +42,6 @@ Assets/AssetStoreTools/
 # Local dotnet test harness artifacts
 TestHarness/bin/
 TestHarness/obj/
+
+# AndroidApp intermediate build
+AndroidApp/build/
