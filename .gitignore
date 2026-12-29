@@ -46,3 +46,6 @@ TestHarness/obj/
 
 # AndroidApp intermediate build
 AndroidApp/build/
+
+# Godot import cache
+GodotProject/.godot/
