@@ -16,8 +16,9 @@ OUT_DIR="$REPO_ROOT/Builds/Android"
 rm -rf "$BUILD_DIR"
 mkdir -p "$GEN_DIR" "$OBJ_DIR" "$DEX_DIR" "$OUT_DIR" "$SCRIPT_DIR/assets/www"
 
-# Sync latest playable prototype into Android assets
+# Sync latest 3D playable game + offline Three.js bundle into Android assets
 cp "$REPO_ROOT/WebPrototype/index.html" "$SCRIPT_DIR/assets/www/index.html"
+cp "$REPO_ROOT/WebPrototype/three.min.js" "$SCRIPT_DIR/assets/www/three.min.js"
 
 # 1. Compile Android resources with aapt2
 "$BUILD_TOOLS/aapt2" compile --dir "$SCRIPT_DIR/res" -o "$BUILD_DIR/res.zip"
@@ -53,7 +54,7 @@ if [ ! -f "$KEYSTORE" ]; then
     -dname "CN=RaftarRush,O=RaftarRush,C=PK" >/dev/null 2>&1
 fi
 
-FINAL_APK="$OUT_DIR/RaftarRush-lahore-v0.1.0.apk"
+FINAL_APK="$OUT_DIR/RaftarRush-lahore-3d-v0.2.0.apk"
 "$BUILD_TOOLS/apksigner" sign \
   --ks "$KEYSTORE" \
   --ks-pass pass:android \

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       build_format:
-        description: 'Android output format (apk or aab)'
+        description: 'Unity Android output format (apk or aab)'
         required: true
         default: 'apk'
 
@@ -27,10 +27,39 @@ jobs:
       - name: Run NUnit Core Tests
         run: dotnet test TestHarness/RaftarRush.Tests.csproj --verbosity normal
 
-  unity-android-build:
-    name: Unity 6 Android Build
+  android-3d-apk:
+    name: Build 3D Android APK (No License Needed)
     needs: core-tests
-    if: ${{ vars.ENABLE_UNITY_CI == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Setup Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '21'
+
+      - name: Setup Android SDK 35
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android 35 platform & build-tools
+        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+
+      - name: Build & Sign 3D Android APK
+        run: ./AndroidApp/build_apk.sh
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RaftarRush-3D-APK
+          path: Builds/Android/RaftarRush-lahore-3d-v0.2.0.apk
+
+  unity-android-build:
+    name: Unity 6 Android Build (Requires License)
+    needs: core-tests
+    if: ${{ vars.ENABLE_UNITY_CI == 'true' && secrets.UNITY_LICENSE != '' }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
