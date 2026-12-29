@@ -1,0 +1,20 @@
+{
+  "game_title": "Raftar Rush",
+  "tagline": "Feel the Speed. Chase the Adventure.",
+  "btn_play": "Play",
+  "btn_characters": "Characters",
+  "btn_companion": "Companion",
+  "btn_wardrobe": "Wardrobe",
+  "btn_album": "Postcards",
+  "btn_missions": "Missions",
+  "btn_settings": "Settings",
+  "btn_pause": "Pause",
+  "btn_resume": "Resume",
+  "btn_restart": "Restart",
+  "hud_score": "Score",
+  "hud_coins": "Coins",
+  "hud_best": "Best",
+  "results_top_runs": "Local Top 5",
+  "settings_language": "Language",
+  "settings_swipe_sensitivity": "Swipe Sensitivity"
+}

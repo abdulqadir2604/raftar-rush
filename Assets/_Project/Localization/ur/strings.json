@@ -1,0 +1,20 @@
+{
+  "game_title": "رفتار رش",
+  "tagline": "رفتار محسوس کریں۔ مہم جوئی کا پیچھا کریں۔",
+  "btn_play": "کھیلیں",
+  "btn_characters": "کردار",
+  "btn_companion": "ساتھی بلی",
+  "btn_wardrobe": "لباس",
+  "btn_album": "پوسٹ کارڈز",
+  "btn_missions": "مشن",
+  "btn_settings": "ترتیبات",
+  "btn_pause": "روکیں",
+  "btn_resume": "جاری رکھیں",
+  "btn_restart": "دوبارہ شروع",
+  "hud_score": "اسکور",
+  "hud_coins": "سکے",
+  "hud_best": "بہترین",
+  "results_top_runs": "مقامی بہترین ۵",
+  "settings_language": "زبان",
+  "settings_swipe_sensitivity": "سوائپ حساسیت"
+}
