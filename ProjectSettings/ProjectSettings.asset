@@ -1,0 +1,15 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 27
+  productName: Raftar Rush
+  companyName: RaftarRush
+  applicationIdentifier:
+    Android: com.raftarrush.game
+  AndroidMinSdkVersion: 24
+  AndroidTargetSdkVersion: 35
+  AndroidTargetArchitectures: 2
+  scriptingBackend:
+    Android: 1
