@@ -45,6 +45,7 @@ jobs:
         with:
           unityVersion: 6000.0.32f1
           targetPlatform: Android
+          versioning: None
           buildMethod: RaftarRush.Editor.AndroidBuildScript.BuildFromCli
           androidExportType: ${{ github.event.inputs.build_format == 'aab' && 'androidAppBundle' || 'androidPackage' }}
 
